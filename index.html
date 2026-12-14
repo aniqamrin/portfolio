@@ -1,654 +1,330 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="author" content="Aniq Amrin Azri" />
-    <meta
-      name="description"
-      content="My name is Aniq Amrin Azri, I build modern high-quality web apps and AI solutions, focused on performance, forecasting and usability."
-    />
-    <meta
-      name="keywords"
-      content="sites, web, development, frontend, backend, full-stack, AI, machine learning, LSTM, FinBERT, Next.js, Python, Aniq Amrin Azri, aniqamrin, portfolio, developer"
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#986DFF" />
-    <meta name="copyright" content="Aniq Amrin Azri 2026" />
-    <meta http-equiv="content-language" content="en" />
-    <meta
-      property="og:image"
-      content="assets/image/preview.png"
-    />
-    <meta property="og:title" content="Portfolio // Aniq Amrin Azri" />
-    <meta property="og:description" content="Portfolio // Aniq Amrin Azri" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <style>
-      html { scroll-behavior: smooth; }
-      .tech-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
-      .tech-pills span {
-        font-size: 1.3rem; padding: 4px 12px; border-radius: 20px;
-        background: rgba(152, 109, 255, 0.12); color: #986DFF;
-        border: 1px solid rgba(152, 109, 255, 0.35); white-space: nowrap;
-      }
-      #s-contact { padding: 96px 24px; text-align: center; background: #111111; border-top: 1px solid #1f1f1f; }
-      #s-contact h2 { font-size: 4rem; color: #ffffff; font-weight: 500; padding-bottom: 8px; }
-      #s-contact h2 span { color: #986DFF; }
-      #s-contact p { color: #9ca3af; font-size: 1.8rem; margin: 16px auto 28px; max-width: 560px; line-height: 1.6; }
-      .contact-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-      .contact-btns a {
-        font-size: 1.8rem; padding: 12px 32px; border-radius: 6px; text-decoration: none;
-        border: 1px solid #986DFF; transition: 0.3s;
-      }
-      .contact-btns a.primary { background: #986DFF; color: #fff; }
-      .contact-btns a.secondary { color: #986DFF; }
-      .contact-btns a:hover { opacity: 0.85; transform: translateY(-2px); }
-      footer { background: #151515 !important; border-top: 1px solid #1f1f1f; }
-      footer p { color: #9ca3af !important; }
-      footer a { color: #986DFF !important; }
-      #skills-cards article { width: 18% !important; height: 110px !important; flex-direction: column; gap: 6px; }
-      #skills-cards article img { width: 48px !important; height: 48px !important; }
-      #skills-cards article small { font-size: 1.2rem; color: #9ca3af; }
-      @media screen and (max-width: 768px) {
-        #skills-cards article { width: 30% !important; }
-      }
-      .rf-shot {
-        width: 100%; border-radius: 8px; margin-bottom: 16px;
-        border: 1px solid rgba(152,109,255,.3); display: block;
-      }
-    </style>
-    <link
-      rel="shortcut icon"
-      href="assets/image/logo-page.svg"
-      type="image/x-icon"
-    />
-    <link rel="icon" href="assets/image/logo-page.svg" />
-    <link rel="apple-touch-icon" href="assets/image/logo-page.svg" />
-    <script src="assets/js/svg-inject.min.js"></script>
-    <title>Portfolio // Aniq Amrin Azri</title>
-  </head>
+<html lang="en" style="color-scheme: dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>$ANIQ // Aniq Amrin Azri</title>
+  <meta name="description" content="Aniq Amrin Azri, software developer building AI and web applications. Revenue Flow, Face2Go, EcosystemOS AI, Cursor Buddy.">
+  <meta name="author" content="Aniq Amrin Azri">
+  <meta name="theme-color" content="#07080a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#stage">Skip to content</a>
 
-  <body>
-    <header>
-      <div class="grid-layout">
-        <nav>
-          <div style="font-size: 2.2rem; font-weight: 600; color: #fff; letter-spacing: 0.5px;">&lt;aniq<span style="color: #986DFF;">amrin</span>/&gt;</div>
-          <div class="mobile-menu">
-            <div class="line1"></div>
-            <div class="line2"></div>
-            <div class="line3"></div>
-          </div>
-          <ul class="nav-list">
-            <li><a href="#s-about">About</a></li>
-            <li><a href="#s-experience">Experience</a></li>
-            <li><a href="#s-projects">Projects</a></li>
-            <li><a href="#s-services">What I do</a></li>
-            <li><a href="#s-skills">Skills</a></li>
-            <li><a href="#s-contact">Contact</a></li>
-          </ul>
-        </nav>
+  <!-- BOOT SEQUENCE (first visit only) -->
+  <div id="boot" aria-hidden="true">
+    <div class="boot-inner">
+      <pre id="boot-log"></pre>
+      <p class="boot-skip">Press any key to skip</p>
+    </div>
+  </div>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="tb-left">
+      <a class="brand" href="#home" data-go="1" aria-label="Aniq Amrin Azri home">
+        <span class="b1">&lt;aniq</span><span class="b2">amrin</span><span class="b1">/&gt;</span>
+      </a>
+      <div class="cmdline" aria-hidden="true">
+        <span class="cmd-input">ANIQ MY Equity</span>
+        <code class="cmd-fn" id="cmd-fn">MAP</code>
+        <span class="cmd-go">&lt;GO&gt;</span>
       </div>
-    </header>
+    </div>
+    <div class="tb-right">
+      <div class="tb-quote" title="$ANIQ share price updates as you read each screen">
+        <span class="tq-sym">$ANIQ</span>
+        <span class="tq-px" id="tq-px">100.00</span>
+        <span class="tq-chg up" id="tq-chg">+0.00%</span>
+      </div>
+      <div class="tb-status"><span class="dot"></span><span id="mkt-status">Open</span></div>
+      <div class="tb-clock" id="clock">--:--:-- MYT</div>
+      <button class="tb-btn" id="btn-game" type="button" title="Play Call It (M)">
+        <span>Call It</span>
+      </button>
+      <button class="tb-btn icon-only" id="btn-sound" type="button" title="Toggle sound (S)" aria-label="Toggle sound" aria-pressed="false">
+        <svg class="ico-off" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2zM11 6l4 4m0-4l-4 4" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <svg class="ico-on" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2zM11.5 5.5a3.5 3.5 0 010 5M13 4a6 6 0 010 8" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
 
-    <main>
-      <section id="s-home">
-        <div class="grid-layout">
-          <div id="home">
-            <div id="home-container-text">
-              <h1 class="delayMediumReveal">
-                Hi 👋, I'm Aniq,
-                <span>software developer</span> building AI & web apps.
-              </h1>
-              <p class="typewriter">
-                Final-year student, ex-Virtual Guards, hackathon lover into fintech — Revenue Flow, Face2Go, trading bots.
-              </p>
+  <!-- NEWS TICKER -->
+  <div class="ticker" aria-label="Project headlines">
+    <span class="ticker-label">NEWS</span>
+    <div class="ticker-track"><div class="ticker-move" id="ticker-move"></div></div>
+  </div>
 
-              <a
-                href="#s-projects"
-                class="delayExtraBigReveal"
-              >
-                View my projects
-              </a>
-            </div>
+  <!-- STAGE -->
+  <main class="stage" id="stage" tabindex="-1">
+    <div id="fx-stage" aria-hidden="true"></div>
 
-            <img
-              src="assets/image/logo.svg"
-              alt="icon aniq"
-              onload="SVGInject(this)"
-              id="logo"
-              width="500px"
-              height="500px"
-            />
+    <!-- 1 · QUOTE (MAP <GO>) -->
+    <section class="screen" id="home" data-code="MAP" data-title="Quote" aria-label="Quote">
+      <div class="hero">
+        <div class="hero-left">
+          <h1>Aniq Amrin Azri</h1>
+          <p class="hero-sub">Software developer building AI and web applications</p>
+          <p class="hero-lead">Final-year CS/AI student with 6 months of industry experience at Virtual Guards. Building Revenue Flow for Malaysian SMEs, biometric payment prototypes, and desktop AI tools.</p>
+          <dl class="facts">
+            <div><dt>Location</dt><dd>Malaysia (KUL)</dd></div>
+            <div><dt>Experience</dt><dd>6 mo (Virtual Guards)</dd></div>
+            <div><dt>Flagship</dt><dd>Revenue Flow</dd></div>
+            <div><dt>Public repos</dt><dd>20+</dd></div>
+          </dl>
+          <div class="cta">
+            <button class="btn btn-primary" type="button" data-go="4">View positions</button>
+            <button class="btn" type="button" data-go="8">Contact</button>
+            <a class="btn btn-ghost" href="https://github.com/aniqamrin" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="s-about">
-        <div class="grid-layout">
-          <div>
-            <div id="creator-photo" class="delayMediumReveal">
-              <h3 class="delayExtraBigReveal">Builder of Revenue Flow</h3>
+    <!-- 2 · PROFILE -->
+    <section class="screen" id="about" data-code="PROF" data-title="Profile" aria-label="Profile">
+      <div class="panel filing">
+        <div class="panel-head">
+          <span><span class="ph-go">DES &lt;GO&gt;</span>Profile</span>
+          <span class="dim">Aniq Amrin Azri</span>
+        </div>
+        <div class="filing-body">
+          <article class="filing-main">
+            <h2>Aniq Amrin Azri</h2>
+            <p class="filing-role">AI Engineer and Full-Stack Developer</p>
+            <h3>Background</h3>
+            <p>Final-year Computer Science / AI student with 6 months of industry experience as a Web Developer at Virtual Guards.</p>
+            <p>Most of my recent work sits around financial software: Revenue Flow (forecasting and cash-flow intelligence for Malaysian SMEs), Face2Go (biometric Touch 'n Go wallet payments), trading bot experiments, and hackathon builds such as EcosystemOS AI.</p>
+            <h3>How I work</h3>
+            <p>Outside class I join hackathons. I like scoping fast, coding under pressure, and shipping a working demo.</p>
+          </article>
+          <aside class="filing-side">
+            <table class="kv">
+              <tr><th>Ticker</th><td class="mono amber">ANIQ</td></tr>
+              <tr><th>Focus</th><td>AI, Fintech, Web</td></tr>
+              <tr><th>Current build</th><td>Revenue Flow (2025)</td></tr>
+              <tr><th>Prior role</th><td>Virtual Guards</td></tr>
+              <tr><th>Education</th><td>CS / AI Degree (2022–now)</td></tr>
+              <tr><th>Core stack</th><td>Next.js, TS, Postgres</td></tr>
+              <tr><th>Availability</th><td class="up">Open to work</td></tr>
+            </table>
+            <div class="filing-links">
+              <a href="https://github.com/aniqamrin" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://my.linkedin.com/in/aniq-amrin-559199314" target="_blank" rel="noopener">LinkedIn</a>
             </div>
-            <div>
-              <h4 class="delayMediumReveal">Who am I</h4>
-              <h2 class="delaySmallReveal">Aniq Amrin Azri</h2>
-              <h3 class="delayMediumReveal">
-                AI Engineer & Full-Stack Developer
-              </h3>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-              <p class="delayLargeReveal">
-                My name is Aniq Amrin Azri. I'm a final-year degree student
-                with 6 months of industry experience as a Web Developer at Virtual Guards.
-                I'm into finance-flavoured software — Revenue Flow (financial
-                intelligence for Malaysian SMEs), Face2Go (biometric TnG payments),
-                trading bots — plus hackathon builds like EcosystemOS AI.
-                Outside class I join hackathons — I love the competitiveness:
-                scoping fast, coding under pressure and shipping a working demo.
-              </p>
-              <nav class="delayLargeReveal">
-                <ul>
-                  <a
-                    href="https://github.com/aniqamrin"
-                    rel="noopener"
-                    target="_blank"
-                    ><li>
-                      <img
-                        src="./assets/icons/github.svg"
-                        alt="GitHub icon"
-                        onload="SVGInject(this)"
-                      /></li
-                  ></a>
-
-                  <a
-                    href="https://my.linkedin.com/in/aniq-amrin-559199314"
-                    rel="noopener"
-                    target="_blank"
-                    ><li>
-                      <img
-                        src="./assets/icons/linkedin.svg"
-                        rel="noopener"
-                        alt="LinkedIn icon"
-                        onload="SVGInject(this)"
-                      /></li
-                  ></a>
-                </ul>
-              </nav>
-            </div>
+    <!-- 3 · HOLDINGS -->
+    <section class="screen" id="skills" data-code="HOLD" data-title="Holdings" aria-label="Holdings">
+      <div class="panel holdings">
+        <div class="panel-head">
+          <span><span class="ph-go">PORT &lt;GO&gt;</span>Holdings — 23 tools</span>
+          <div class="hold-filters" id="hold-filters" role="group" aria-label="Filter holdings by class">
+            <button type="button" data-cls="ALL" aria-pressed="true">All</button>
+            <button type="button" data-cls="WEB" aria-pressed="false">Web</button>
+            <button type="button" data-cls="DATA" aria-pressed="false">Backend</button>
+            <button type="button" data-cls="AI" aria-pressed="false">AI / ML</button>
+            <button type="button" data-cls="SYS" aria-pressed="false">Systems</button>
+            <button type="button" data-cls="DSGN" aria-pressed="false">Design</button>
           </div>
         </div>
-      </section>
-
-      <section id="s-experience">
-        <div class="grid-layout">
-          <h2 class="delaySmallReveal">Experience <span>.</span></h2>
-          <div id="experience">
-            <div
-              class="option-experience intervalCardReveal"
-              id="experience-company"
-            >
-              <div class="company digitalhouse activeExperience">
-                <h3>Revenue Flow</h3>
-              </div>
-              <div class="company contweb">
-                <h3>Virtual Guards</h3>
-              </div>
-              <div class="company codigofontetv">
-                <h3>Degree Student</h3>
-              </div>
-            </div>
-            <div class="text-experience intervalCardReveal">
-              <div>
-                <h4 class="titleExperience">
-                  Founder & Full-Stack Developer (Self-employed)
-                </h4>
-                <p class="dateExperience">2025 - Present</p>
-              </div>
-              <h5 class="companyExperience">Revenue Flow</h5>
-              <p class="changeExperience">
-                Building Revenue Flow, a financial intelligence platform for
-                Malaysian SMEs. Next.js + PostgreSQL + Prisma with revenue
-                forecasting (moving averages, exponential smoothing, regression
-                with backtesting), 30/60/90-day cash-flow projection, business
-                health score, MY tax estimators, CSV import, and an AI advisor
-                (OpenAI + offline fallback).
-              </p>
-            </div>
+        <div class="holdings-body">
+          <div class="alloc">
+            <svg id="donut" viewBox="0 0 120 120" aria-hidden="true"></svg>
+            <ul class="alloc-legend" id="alloc-legend"></ul>
+          </div>
+          <div class="hold-table-wrap">
+            <table class="hold-table">
+              <thead><tr><th>Sym</th><th>Instrument</th><th>Class</th><th class="r">Weight</th></tr></thead>
+              <tbody id="hold-rows"></tbody>
+            </table>
+          </div>
+          <div class="hold-detail" id="hold-detail">
+            <p class="hd-sym">—</p>
+            <p class="hd-text">Select a holding to read where I use it.</p>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="s-projects">
-        <div class="grid-layout">
-          <h2 class="delaySmallReveal">Projects <span>.</span></h2>
-          <div id="projects">
-            <article class="intervalCardReveal teslabank">
-              <h3>Revenue Flow ⭐ Featured</h3>
-              <img src="assets/image/revenueflow.png" alt="Revenue Flow dashboard screenshot" class="rf-shot" onerror="this.style.display='none'" />
-              <p>
-                Financial intelligence platform for Malaysian SMEs. Forecasting,
-                cash-flow, AI advisor. Built with Next.js, PostgreSQL, Prisma.
-              </p>
-              <div class="tech-pills">
-                <span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>OpenAI</span><span>Docker</span>
-              </div>
-
-              <a
-                href="https://github.com/aniqamrin"
-                rel="noopener"
-                target="_blank"
-                id="teslabank"
-                >Private repo - demo on request
-              </a>
-            </article>
-
-            <article class="intervalCardReveal naped">
-              <h3>Face2Go</h3>
-              <p>
-                AI biometric payment layer for Touch 'n Go wallets — live face
-                capture verified with AWS Rekognition, fallback passcode,
-                PostgreSQL ledger. FinHack build.
-              </p>
-              <div class="tech-pills">
-                <span>JavaScript</span><span>AWS Rekognition</span><span>PostgreSQL</span><span>Prisma</span><span>Docker</span>
-              </div>
-
-              <a
-                href="https://github.com/aniqamrin/Face2Go-TnG-Finhack"
-                rel="noopener"
-                target="_blank"
-                id="naped"
-                >View project
-              </a>
-            </article>
-
-            <article class="intervalCardReveal efront">
-              <h3>EcosystemOS AI</h3>
-              <p>
-                Hackathon platform connecting startups, mentors and investors —
-                matching + relationship graph powered by Google Gemini AI.
-              </p>
-              <div class="tech-pills">
-                <span>Next.js 15</span><span>TypeScript</span><span>Gemini AI</span><span>PostgreSQL</span>
-              </div>
-              <a
-                href="https://github.com/aniqamrin/BWAI_HACKATHON"
-                rel="noopener"
-                target="_blank"
-                id="efront"
-                >View project
-              </a>
-            </article>
-
-            <article class="intervalCardReveal steam">
-              <h3>Cursor Buddy</h3>
-              <p>Windows-native AI companion — Ctrl+Shift+Space pops a bubble at your cursor with screen OCR context, streaming OpenAI + Gemini. Tauri + Rust.</p>
-              <div class="tech-pills">
-                <span>Rust</span><span>Tauri</span><span>TypeScript</span><span>OpenAI</span><span>Gemini</span>
-              </div>
-              <a
-                href="https://github.com/aniqamrin/cursor-buddy"
-                rel="noopener"
-                target="_blank"
-                id="steam"
-                >View project
-              </a>
-            </article>
-
-            <article class="intervalCardReveal teslabank">
-              <h3>LinguaFox</h3>
-              <p>
-                English learning RPG with monster catching, inspired by Pokémon
-                FireRed. Built with JavaScript.
-              </p>
-              <div class="tech-pills">
-                <span>JavaScript</span><span>Game Dev</span>
-              </div>
-              <a
-                href="https://github.com/aniqamrin/linguafox"
-                rel="noopener"
-                target="_blank"
-                id="teslabank"
-                >View project
-              </a>
-            </article>
-
-            <article class="intervalCardReveal naped">
-              <h3>RepLog</h3>
-              <p>
-                Gym workout logger for Android — track reps, sets and progress.
-                Built with Kotlin.
-              </p>
-              <div class="tech-pills">
-                <span>Kotlin</span><span>Android</span>
-              </div>
-              <a
-                href="https://github.com/aniqamrin/RepLog"
-                rel="noopener"
-                target="_blank"
-                id="naped"
-                >View project
-              </a>
-            </article>
-          </div>
-          <a
-            href="https://github.com/aniqamrin?tab=repositories"
-            rel="noopener"
-            target="_blank"
-            class="delayExtraBigReveal"
-            >Repositories on GitHub</a
-          >
+    <!-- 4 · POSITIONS (MASTER-DETAIL BLOTTER) -->
+    <section class="screen" id="projects" data-code="POSN" data-title="Positions" aria-label="Positions">
+      <div class="panel positions">
+        <div class="panel-head">
+          <span><span class="ph-go">GIP &lt;GO&gt;</span>Positions — 6 projects</span>
+          <a class="head-link" href="https://github.com/aniqamrin?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub</a>
         </div>
-      </section>
-
-      <section id="s-services">
-        <div class="grid-layout">
-          <h2 class="delaySmallReveal">What I do <span>.</span></h2>
-          <div id="services">
-            <article class="intervalCardReveal">
-              <div>
-                <img
-                  src="assets/icons/icon-front.svg"
-                  width="100px"
-                  height="100px"
-                  alt="code icon"
-                />
-              </div>
-              <h3>Hackathon Builds</h3>
-              <p>
-                I love competitive coding — scoping fast, building under
-                pressure and shipping a working demo in 24-48 hours.
-              </p>
-            </article>
-
-            <article class="intervalCardReveal">
-              <div>
-                <img
-                  src="assets/icons/icon-design.svg"
-                  width="100px"
-                  height="100px"
-                  alt="layers icon"
-                />
-              </div>
-              <h3>AI & ML Prototypes</h3>
-              <p>
-                LSTM forecasting, FinBERT sentiment analysis and AI advisors
-                grounded in real data — my FYP territory.
-              </p>
-            </article>
-
-            <article class="intervalCardReveal">
-              <div>
-                <img
-                  src="assets/icons/icon-app-design.svg"
-                  width="100px"
-                  height="100px"
-                  alt="chart icon"
-                />
-              </div>
-              <h3>Full-Stack Web Apps</h3>
-              <p>
-                Dashboards and web apps with Next.js, TypeScript, PostgreSQL
-                and Prisma — like Revenue Flow.
-              </p>
-            </article>
-          </div>
+        <div class="pos-blotter">
+          <div class="pos-list" id="pos-list" role="listbox" aria-label="Projects"></div>
+          <div class="pos-detail" id="pos-detail" aria-live="polite"></div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="s-skills">
-        <div class="grid-layout">
-          <div id="skills">
-            <article id="skills-text">
-              <h2 class="delaySmallReveal">Skills <span>.</span></h2>
-              <p class="delayMediumReveal changeDescription">
-                *hover over a card to read*
-              </p>
-            </article>
+    <!-- 5 · HISTORY -->
+    <section class="screen" id="experience" data-code="HIST" data-title="History" aria-label="History">
+      <div class="panel history">
+        <div class="panel-head">
+          <span><span class="ph-go">HIST &lt;GO&gt;</span>Experience</span>
+          <span class="dim">2022 to present</span>
+        </div>
+        <div class="hist-chart-wrap"><canvas id="hist-chart"></canvas></div>
+        <ol class="hist-list" id="hist-list"></ol>
+      </div>
+    </section>
 
-            <div id="skills-cards">
-              <article class="html intervalCardReveal">
-                <img
-                  src="assets/icons/html.svg"
-                  width="60px"
-                  height="60px"
-                  alt="html icon"
-                />
-              </article>
-              <article class="css intervalCardReveal">
-                <img
-                  src="assets/icons/css.svg"
-                  width="60px"
-                  height="60px"
-                  alt="css icon"
-                />
-              </article>
-              <article class="js intervalCardReveal">
-                <img
-                  src="assets/icons/javascript.svg"
-                  width="60px"
-                  height="60px"
-                  alt="javascript icon"
-                />
-              </article>
-              <article class="typescript intervalCardReveal">
-                <img
-                  src="assets/icons/typescript.svg"
-                  width="60px"
-                  height="60px"
-                  alt="typescript icon"
-                />
-              </article>
-              <article class="react intervalCardReveal">
-                <img
-                  src="assets/icons/react.svg"
-                  width="60px"
-                  height="60px"
-                  alt="react icon"
-                />
-              </article>
-              <article class="next intervalCardReveal">
-                <img
-                  src="assets/icons/next.svg"
-                  width="60px"
-                  height="60px"
-                  alt="next icon"
-                />
-              </article>
-              <article class="tailwind intervalCardReveal">
-                <img
-                  src="assets/icons/tailwindcss.svg"
-                  width="60px"
-                  height="60px"
-                  alt="tailwind icon"
-                />
-              </article>
-              <article class="python intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="python icon"
-                />
-              </article>
+    <!-- 6 · TRACK RECORD -->
+    <section class="screen" id="achievements" data-code="RATE" data-title="Track Record" aria-label="Track Record">
+      <div class="panel ratings">
+        <div class="panel-head">
+          <span><span class="ph-go">ANR &lt;GO&gt;</span>Track record</span>
+          <span class="dim">Public builds and milestones</span>
+        </div>
+        <div class="rate-grid" id="rate-grid"></div>
+      </div>
+    </section>
 
-              <article class="postgres intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="postgresql icon"
-                />
-              </article>
+    <!-- 7 · ORDER BOOK -->
+    <section class="screen" id="services" data-code="BOOK" data-title="Availability" aria-label="Availability">
+      <div class="panel book">
+        <div class="panel-head">
+          <span><span class="ph-go">BOOK &lt;GO&gt;</span>What I build</span>
+          <span class="dim">Open to internships, freelance, and hackathon teams</span>
+        </div>
+        <div class="book-head"><span>What you bring</span><span>What I deliver</span><span class="r">Status</span></div>
+        <div class="book-rows" id="book-rows"></div>
+        <div class="book-foot">
+          <p class="book-note">Fastest response via LinkedIn or email.</p>
+          <button class="btn btn-primary" type="button" data-go="8">Open order ticket</button>
+        </div>
+      </div>
+    </section>
 
-              <article class="docker intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="docker icon"
-                />
-              </article>
-
-              <article class="kotlin intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="kotlin icon"
-                />
-              </article>
-
-              <article class="sass intervalCardReveal">
-                <img
-                  src="assets/icons/sass.svg"
-                  width="60px"
-                  height="60px"
-                  alt="sass icon"
-                />
-              </article>
-
-              <article class="git intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="git icon"
-                />
-              </article>
-
-              <article class="tensorflow intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="tensorflow icon"
-                />
-              </article>
-
-              <article class="pytorch intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="pytorch icon"
-                />
-              </article>
-
-              <article class="jupyter intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="jupyter icon"
-                />
-              </article>
-
-              <article class="figma intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="figma icon"
-                />
-              </article>
-
-              <article class="prisma intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="prisma icon"
-                />
-              </article>
-
-              <article class="cplusplus intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="c++ icon"
-                />
-              </article>
-
-              <article class="java intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="java icon"
-                />
-              </article>
-
-              <article class="rust intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="rust icon"
-                  style="filter: invert(1);"
-                />
-              </article>
-
-              <article class="csharp intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="c# icon"
-                />
-              </article>
-
-              <article class="php intervalCardReveal">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
-                  width="60px"
-                  height="60px"
-                  alt="php icon"
-                />
-              </article>
+    <!-- 8 · ORDER TICKET -->
+    <section class="screen" id="contact" data-code="TCKT" data-title="Contact" aria-label="Contact">
+      <div class="panel ticket">
+        <div class="panel-head">
+          <span><span class="ph-go">MSG &lt;GO&gt;</span>Contact</span>
+          <span class="dim">Direct message or email</span>
+        </div>
+        <form class="ticket-form" id="ticket-form" autocomplete="off">
+          <div class="tk-row">
+            <span class="tk-label">Topic</span>
+            <div class="seg" role="radiogroup" aria-label="Topic">
+              <label><input type="radio" name="side" value="Internship" checked><span>Internship</span></label>
+              <label><input type="radio" name="side" value="Hackathon team"><span>Hackathon</span></label>
+              <label><input type="radio" name="side" value="Freelance"><span>Freelance</span></label>
+              <label><input type="radio" name="side" value="General"><span>Say hi</span></label>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section id="s-contact">
-        <div class="grid-layout">
-          <h2 class="delaySmallReveal">Let's build something <span>.</span></h2>
-          <p class="delayMediumReveal">
-            Open to internships, hackathon teams, freelance dashboards and
-            AI prototype work. Fastest way to reach me is LinkedIn or email.
-          </p>
-          <div class="contact-btns delayLargeReveal">
-            <a class="primary" href="https://my.linkedin.com/in/aniq-amrin-559199314" rel="noopener" target="_blank">LinkedIn</a>
-            <a class="secondary" href="https://github.com/aniqamrin" rel="noopener" target="_blank">GitHub</a>
-            <a class="secondary" href="mailto:aniqamrin@gmail.com">Email me</a>
+          <div class="tk-row">
+            <label for="tk-name">Name / company</label>
+            <input id="tk-name" name="name" type="text" autocomplete="name" placeholder="Jane Tan, Acme Labs…">
           </div>
-        </div>
-      </section>
-
-      <footer>
-        <div class="grid-layout">
-          <p>
-            Copyright © 2026
-            <a href="https://github.com/aniqamrin" rel="noopener" target="_blank">
-              aniqamrin.
-            </a>
-            All rights reserved.
-          </p>
-
-          <div>
-            <p>Built by Aniq Amrin Azri</p>
+          <div class="tk-row tk-msg">
+            <label for="tk-msg">Message</label>
+            <textarea id="tk-msg" name="msg" rows="3" placeholder="What are we building…"></textarea>
           </div>
+          <div class="tk-actions">
+            <button type="submit" class="btn btn-primary">Send email</button>
+            <button type="button" class="btn" id="copy-email">Copy aniqamrin@gmail.com</button>
+          </div>
+        </form>
+        <div class="routes">
+          <a class="route" href="https://my.linkedin.com/in/aniq-amrin-559199314" target="_blank" rel="noopener"><span class="rt-sym">LNKD</span><span>LinkedIn</span></a>
+          <a class="route" href="https://github.com/aniqamrin" target="_blank" rel="noopener"><span class="rt-sym">GHUB</span><span>GitHub</span></a>
+          <a class="route" href="mailto:aniqamrin@gmail.com"><span class="rt-sym">MAIL</span><span>aniqamrin@gmail.com</span></a>
         </div>
-      </footer>
-    </main>
+      </div>
+    </section>
 
-    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
-    <script type="module" src="assets/js/main.js"></script>
-  </body>
+    <!-- 9 · CLOSING -->
+    <section class="screen" id="outro" data-code="BELL" data-title="Closing" aria-label="Closing">
+      <div class="closing">
+        <p class="cl-tag">Market closed</p>
+        <h2>Thanks for looking through.</h2>
+        <p class="cl-line">Everything here was built to ship and be used.</p>
+        <p class="cl-line">Always building the next thing.</p>
+        <p class="cl-sig">Aniq Amrin Azri</p>
+        <div class="cl-summary" id="cl-summary"></div>
+        <button class="btn" type="button" data-go="1">Return to start</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- BOTTOM HUD -->
+  <footer class="hud" id="hud">
+    <div class="hud-top">
+      <div class="xp">
+        <span class="xp-lvl" id="xp-lvl">1</span>
+        <div class="xp-bar" id="xp-bar" title="Sections read"></div>
+        <span class="xp-val" id="xp-val">1/9</span>
+      </div>
+    </div>
+    <nav class="hotbar" id="hotbar" aria-label="Sections"></nav>
+    <p class="hint"><span class="desk">1–9 · ← → · scroll · F3 console · M Call It · S sound</span><span class="mob">Swipe or tap a tab</span></p>
+  </footer>
+
+  <!-- TOASTS -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <!-- TOOLTIP -->
+  <div class="tip" id="tip" role="tooltip"><b></b><span></span></div>
+
+  <!-- DEV CONSOLE (F3) -->
+  <div class="devcon" id="devcon" aria-hidden="true">
+    <pre class="dc-left" id="dc-left"></pre>
+    <pre class="dc-right" id="dc-right"></pre>
+  </div>
+
+  <!-- MODAL: mobile project detail -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="scrim" data-close></div>
+    <div class="modal-box panel">
+      <div class="panel-head">
+        <span id="modal-kicker">Position</span>
+        <button class="x" type="button" data-close aria-label="Close">Esc</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: mini-game -->
+  <div class="modal" id="game" role="dialog" aria-modal="true" aria-labelledby="game-title" hidden>
+    <div class="scrim" data-close></div>
+    <div class="modal-box panel game-box">
+      <div class="panel-head">
+        <span id="game-title">Call It · $RNDM</span>
+        <button class="x" type="button" data-close aria-label="Close">Esc</button>
+      </div>
+      <div class="game-stats">
+        <div><span>Balance</span><b id="g-bal">$10,000</b></div>
+        <div><span>Streak</span><b id="g-streak">0</b></div>
+        <div><span>Multiplier</span><b id="g-mult">1.0×</b></div>
+        <div><span>Best</span><b id="g-best">0</b></div>
+      </div>
+      <div class="game-chart-wrap"><canvas id="game-chart"></canvas><div class="game-flash" id="game-flash"></div></div>
+      <p class="game-msg" id="game-msg">Will the next candle close higher or lower? Each call stakes 10% of your balance.</p>
+      <div class="game-actions">
+        <button class="btn btn-up" id="g-up" type="button"><b>Higher</b><span>Up arrow</span></button>
+        <button class="btn btn-down" id="g-down" type="button"><b>Lower</b><span>Down arrow</span></button>
+      </div>
+      <p class="game-foot">Hit a 10-call streak for the jackpot. <button class="linkish" id="g-reset" type="button">Reset balance</button></p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script type="module" src="js/fx-stage.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/app.js"></script>
+</body>
 </html>
